@@ -1,0 +1,6 @@
+High dynamic range
+
+Las imágenes de alto rango dinámico (HDR) son un conjunto de técnicas que permiten un mejor rango dinámico de luminancias entre las zonas más claras y las más oscuras de una imagen en comparación con las técnicas de imagen digital estándar o de métodos fotográficos. La fotografía de alto rango dinámico permite obtener imágenes más acorde a las visualizadas por el ojo humano, que cuando observa el mundo que nos rodea es capaz de distinguir detalles en zonas con una diferencia de iluminación muy superior a la soportada por otros formatos como la película o los formatos de imágenes comprimidas. Este rango dinámico más extenso permite a las imágenes HDR representar con más exactitud el extenso rango de niveles de intensidad encontrados en escenas reales, que van desde luz solar directa hasta la débil luz de las estrellas.
+
+[HDR](https://es.wikipedia.org/wiki/High_dynamic_range)
+![Tortuga y puesta de sol. (Técnica HDR)](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Turtle_golfina_escobilla_oaxaca_mexico_claudio_giovenzana_2010.jpg/1024px-Turtle_golfina_escobilla_oaxaca_mexico_claudio_giovenzana_2010.jpg)
